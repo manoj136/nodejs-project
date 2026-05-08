@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: nodejs-sample-project
+  description: Nodejs project
+  tags:
+    - nodejs
+    - express
+    - backend
+spec:
+  type: service
+  lifecycle: sandbox
+  owner: msbx-team
